@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>Program.cs</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #6c95eb;}
+.s1 { color: #d0d0d0;}
+.s2 { color: #bdbdbd;}
+.s3 { color: #c9a26d;}
+.s4 { color: #ed94c0;}
+</style>
+</head>
+<body bgcolor="#191a1c">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Program.cs</font>
+</center></td></tr></table>
+<pre><span class="s0">using </span><span class="s1">Ex7</span><span class="s2">;</span>
+
+<span class="s0">class </span><span class="s1">Program</span>
+<span class="s2">{</span>
+    <span class="s0">static void </span><span class="s1">Main</span><span class="s2">()</span>
+    <span class="s2">{</span>
+        <span class="s1">var carrinho </span><span class="s2">= </span><span class="s0">new </span><span class="s1">CarrinhodeCompras</span><span class="s2">();</span>
+
+        <span class="s1">carrinho</span><span class="s2">.</span><span class="s1">AdicionarItem</span><span class="s2">(</span><span class="s0">new </span><span class="s1">ProdutoEletronico</span><span class="s2">(</span><span class="s3">&quot;Smartphone&quot;</span><span class="s2">, </span><span class="s4">1500.00m</span><span class="s2">));</span>
+        <span class="s1">carrinho</span><span class="s2">.</span><span class="s1">AdicionarItem</span><span class="s2">(</span><span class="s0">new </span><span class="s1">ProdutoLivro</span><span class="s2">(</span><span class="s3">&quot;C# Avançado&quot;</span><span class="s2">, </span><span class="s4">89.90m</span><span class="s2">));</span>
+        <span class="s1">carrinho</span><span class="s2">.</span><span class="s1">AdicionarItem</span><span class="s2">(</span><span class="s0">new </span><span class="s1">ProdutoMovel</span><span class="s2">(</span><span class="s3">&quot;Cadeira Gamer&quot;</span><span class="s2">, </span><span class="s4">899.00m</span><span class="s2">));</span>
+
+        <span class="s0">decimal </span><span class="s1">distancia </span><span class="s2">= </span><span class="s4">50m</span><span class="s2">;</span>
+        <span class="s0">decimal </span><span class="s1">freteTotal </span><span class="s2">= </span><span class="s1">carrinho</span><span class="s2">.</span><span class="s1">CalcularFreteTotal</span><span class="s2">(</span><span class="s1">distancia</span><span class="s2">);</span>
+
+        <span class="s1">Console</span><span class="s2">.</span><span class="s1">WriteLine</span><span class="s2">(</span><span class="s3">$&quot;Distância: </span><span class="s2">{</span><span class="s1">distancia</span><span class="s2">} </span><span class="s3">Km&quot;</span><span class="s2">);</span>
+        <span class="s1">Console</span><span class="s2">.</span><span class="s1">WriteLine</span><span class="s2">(</span><span class="s3">$&quot;Frete total do carrinho: R$ </span><span class="s2">{</span><span class="s1">freteTotal:F2</span><span class="s2">}</span><span class="s3">&quot;</span><span class="s2">);</span>
+        
+    <span class="s2">}</span>
+<span class="s2">}</span></pre>
+</body>
+</html>
